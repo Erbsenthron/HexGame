@@ -1,0 +1,3 @@
+**Discard**: Lose access to a card by putting it in a communal discard pile. (Recommended: when discarding Character cards, put them under the Tableau instead)
+**Exhaust**: Put a card into your pile of played cards waiting for their regain conditions to be met without executing the cards ability.
+**Deactivate**: Mark a card as inactive, no longer execute the cards effect. (Recommended: "Tap" a deactivated card, by turning it by 90°, to mark it as played, but not being executed)

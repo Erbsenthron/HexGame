@@ -11,7 +11,6 @@ Game Material:
 		[[Oracle Deck]]
 	Tokens:
 		[[Health Tokens|Player Health Tokens]]
-		[[Movement Tokens|Movement Speed Tokens]]
 		[[Threshold Tokens|Enemy Threshold Tokens]]
 		[[Questionmark Tokens]]
 	Figurines:

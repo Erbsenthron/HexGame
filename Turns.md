@@ -10,3 +10,5 @@ Phases:
 	Player may take any slow action they can
 5. Enemy Slow Phase
 	Slow/Mixed Enemies take their actions
+6. Turn End
+	Lose any unspent energy

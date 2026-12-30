@@ -1,0 +1,9 @@
+{
+  "csvSettings": "default",
+  "preferredDelimiter": "auto",
+  "headerRowFiles": {
+    "hand_cards.csv": true,
+    "Cards/hand_cards.csv": true,
+    "Character Sheets/character_tableaus.csv": true
+  }
+}
