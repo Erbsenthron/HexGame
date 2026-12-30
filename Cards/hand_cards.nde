@@ -2,11 +2,11 @@
 ; 1. DECK & PAGE SETUP
 ; ==========================================
 UNIT = CM
-CARDSIZE = 6.35, 8.89
+CARDSIZE = 12.7, 8.89
 DPI = 300
 
-; A4 Portrait with automatic grid placement (3x3 = 9 Poker cards per page)
-PAGE = 21, 29.7, PORTRAIT, HV
+; A4 Landscape fits 2x2 = 4 double-wide (foldable) cards per page
+PAGE = 29.7, 21, LANDSCAPE, HV
 MARGIN = 0.5, 0.5, 0.5, 0.5
 BORDER = RECTANGLE, #000000, 0.04
 
@@ -19,11 +19,32 @@ LINKMULTI = Quantity
 LINK = "hand_cards.csv"
 
 [all] = 1-{(Title)}
+[char_path] = ../Images/Characters
 
 ; ==========================================
-; 3. INLINE ICONS (HTMLKEY)
+; 3. THEME & LAYOUT VARIABLES
 ; ==========================================
-; Replaces each token with an inline <img> tag
+[front_w]      = 6.35
+[card_h]       = 8.89
+[border_width] = 0.15
+
+; Speed Colors (Mixed / Default, Fast, Slow)
+[mixed_color] = #6A4C93
+[mixed_bg]    = #F4F0F9
+
+[fast_color]  = #C83E37
+[fast_bg]     = #FDECEC
+
+[slow_color]  = #2E6F9E
+[slow_bg]     = #EAF3FA
+
+; Card Back Accent Colors
+[card_back_color] = #1A1A1A
+[card_back_bg]    = #2B2B2B
+
+; ==========================================
+; 4. INLINE ICONS (HTMLKEY)
+; ==========================================
 [icon_size] = 12
 [icon_path] = ../Images/Icons
 HTMLKEY = [all], "(X)", "<img src='[icon_path]/hex.png' width='[icon_size]' height='[icon_size]' align='absmiddle'>"
@@ -35,7 +56,7 @@ HTMLKEY = [all], "(S)", "<img src='[icon_path]/slow.png'   width='[icon_size]' h
 HTMLKEY = [all], "(M)", "<img src='[icon_path]/mixed.png'  width='[icon_size]' height='[icon_size]' align='absmiddle'>"
 
 ; ==========================================
-; 4. HTML FONT STYLES
+; 5. HTML FONT STYLES
 ; ==========================================
 HTMLFONT = f_desc,       Arial, 6.5,  , #111111, CENTER
 HTMLFONT = f_desc_small, Arial, 4.5,  , #111111, CENTER
@@ -43,26 +64,26 @@ HTMLFONT = f_regain,     Arial, 7,   B, #222222, CENTER
 HTMLFONT = f_speed,      Arial, 7,  BI, #333333, LEFT
 
 ; ==========================================
-; 5. CONDITIONAL BACKGROUND & HEADER COLORS
+; 6. CONDITIONAL BACKGROUND & HEADER COLORS (FRONT HALF)
 ; ==========================================
 ; Default (Mixed / Purple)
-RECTANGLE = [all], 0, 0, 6.35, 8.89, #6A4C93, #F4F0F9, 0.12
-RECTANGLE = [all], 0.25, 0.25, 5.85, 0.9, #222222, #6A4C93, 0.03
+RECTANGLE = [all], 0, 0, [front_w], [card_h], [mixed_color], [mixed_bg], [border_width]
+RECTANGLE = [all], 0.25, 0.25, 5.85, 0.9, #222222, [mixed_color], 0.03
 
 ; Fast = Red
 IF = [Speed] = "(F)"
-    RECTANGLE = [all], 0, 0, 6.35, 8.89, #C83E37, #FDECEC, 0.12
-    RECTANGLE = [all], 0.25, 0.25, 5.85, 0.9, #222222, #C83E37, 0.03
+    RECTANGLE = [all], 0, 0, [front_w], [card_h], [fast_color], [fast_bg], [border_width]
+    RECTANGLE = [all], 0.25, 0.25, 5.85, 0.9, #222222, [fast_color], 0.03
 ENDIF
 
 ; Slow = Blue
 IF = [Speed] = "(S)"
-    RECTANGLE = [all], 0, 0, 6.35, 8.89, #2E6F9E, #EAF3FA, 0.12
-    RECTANGLE = [all], 0.25, 0.25, 5.85, 0.9, #222222, #2E6F9E, 0.03
+    RECTANGLE = [all], 0, 0, [front_w], [card_h], [slow_color], [slow_bg], [border_width]
+    RECTANGLE = [all], 0.25, 0.25, 5.85, 0.9, #222222, [slow_color], 0.03
 ENDIF
 
 ; ==========================================
-; 6. CARD LAYOUT
+; 7. CARD LAYOUT (FRONT HALF: x = 0 to 6.35)
 ; ==========================================
 ; Energy Cost Circle (Top Left)
 ELLIPSE = [all], 0.35, 0.33, 0.74, 0.74, #222222, #FFD166, 0.04
@@ -84,7 +105,7 @@ RECTANGLE = [all], 3.25, 4.18, 2.85, 0.62, #444444, #E9E9E9, 0.02
 HTMLTEXT = [all], "<table width='100%' height='100%' cellpadding='0' cellspacing='0'><tr><td align='center' valign='middle' style='font-family:Arial; font-size:7.5pt; font-weight:bold; color:#222222;'>Range: [Range]</td></tr></table>", 0.3, 4.18, 2.75, 0.62, #FFFFFF, 0, B, 100
 HTMLTEXT = [all], "<table width='100%' height='100%' cellpadding='0' cellspacing='0'><tr><td align='center' valign='middle' style='font-family:Arial; font-size:7.5pt; font-weight:bold; color:#222222;'>Target: [Target]</td></tr></table>", 3.3, 4.18, 2.75, 0.62, #FFFFFF, 0, B, 100
 
-;; Rules / Description Box (auto-shrinks long descriptions)
+; Rules / Description Box (auto-shrinks long descriptions)
 RECTANGLE = [all], 0.25, 4.95, 5.85, 2.55, #444444, #FFFFFF, 0.03
 
 IF = LEN([Description]) > 140
@@ -101,3 +122,13 @@ HTMLTEXT = [all], "<table width='100%' height='100%' cellpadding='0' cellspacing
 HTMLTEXT = [all], [Speed], 0.3, 8.28, 2.8, 0.4, #FFFFFF, 0, B, 100, f_speed
 FONT = Arial, 7, TI, #555555
 TEXT = [all], [Type], 3.25, 8.28, 2.8, 0.4, RIGHT, CENTER, 0, 100
+
+; ==========================================
+; 8. CARD BACK (RIGHT HALF: x = 6.35 to 12.7)
+; ==========================================
+RECTANGLE = [all], [front_w], 0, [front_w], [card_h], [card_back_color], [card_back_bg], [border_width]
+IMAGE = [all], "[char_path]/[BackImage]", 6.7, 0.35, 5.65, 8.19, 0, P
+RECTANGLE = [all], 6.7, 0.35, 5.65, 8.19, #FFFFFF, EMPTY, 0.04
+
+; Thin center fold line between front and back
+LINE = [all], [front_w], 0, [front_w], [card_h], #000000, 0.03

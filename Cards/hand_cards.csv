@@ -1,27 +1,27 @@
-Title,Cost,Speed,Range,Target,Description,Regain,Type,Image,Quantity
-Dash,0,(F),-,Self,Move up to 2 (X).,Phase End,Explorer,,1
-Stride,0,(M),-,Self,Move up to 2 (X).,Phase End,Explorer,,1
-Sneak,0,(S),-,Self,Move up to 1 (X).,Phase End,Explorer,,1
-Shortsword Strike,1,(M),1,(X) + Enemy,Deal 3 damage to an enemy in a neighboring space.,Phase End,Explorer,,1
-Longbow Shot,2,(S),4,(X) + Enemy,Deal 3 damage to an enemy within range 4.,Phase End,Explorer,,1
-Fan Shot,2,(F),3,(X) + (LS),Deal 1 damage to enemies in the target space and any 2 adjacent spaces.,Phase End,Explorer,,1
-Assist,1,(S),1,(X) + Ally,"Move 1 space in the direction of the target.<br>If an ally is adjacent, spend up to 3 (E) to heal them for the amount of (E) spent.",Regain Phase: Pay 1 (E),Explorer,,1
-Energy Surge,4,(F),-,Self,<b>Remains active until regained.</b><br>Gain +1 (E) at the start of each phase.<br> - Immediately set inactive if you take 3+ damage in a single turn.,Turn Start if inactive,Explorer,,1
-Explorer Upgrade,5,(M),-,Upgrade,"+2 (H) Maximum<br>+1 (E) at Turn Start<br><br><b>On play, choose 1 upgrade:</b><br> - Play movement cards in any phase<br><b>OR</b><br> - Play 1 (S) card in the (F) Phase each turn",Pay 3 (E),Explorer,,1
-Move,0,(F),1,Empty (X),Move to the target space.,Turn Start,Paladin,,2
-Regenerative Stride,1-3,(M),-,Self,Move by 1 (X) per (E) spent.<br>Regain 1 (H) per (X) moved.,Turn Start: Pay 1 (E),Paladin,,1
-Moving Wall,1,(M),1,Empty (X),"Move to the target position.<br>Until the next player phase begins, all damage you take is reduced by 1.",Turn Start,Paladin,,1
-Pray,2,(S),-,Self,Gain 2 (H).<br>Gain 1 (H) when the next Enemy Phase ends.,Turn Start,Paladin,,1
-Prayerful Strike,2,(S),1,(X) + Enemy,Deal 2 damage to the target.<br>Gain 1 (H) if the target dies.,Regain Phase: Pay 1 (E),Paladin,,1
-Flail Swipe,1,(S),1,(X),Deal 2 damage to enemies on the (X) and to enemies on (X) adjacent to the target area and your position.,Turn Start,Paladin,,1
-Protection of Faith,5,(M),-,Upgrade,After taking damage:<br> - Pay 1 (E) to deal 2 damage to the attacker.<br><b>OR</b><br> - Gain 1(H),-1 (E) in Regain Phase to not regain.,Paladin,,1
-Paladin Upgrade,7,(M),-,Upgrade,+4 (H) Maximum<br>+1 (E) at Turn Start<br><b>Steady Faith</b> now costs 1 (E) per 3 damage.<br><b>Bestow Blessings</b> can now target any willing ally.,Pay 2 (E),Paladin,,1
-Move,2,(F),-,Self,Move up to 1 (X).,Turn End,Chronomancer,,1
-Walk,2,(S),-,Self,Move up to 3 (X).,Turn End,Chronomancer,,1
-Time Stop,5,(S),2 (X),(X),Stop all Enemies on the target (X) and adjacent (X) from moving until the end of the turn.,Never,Chronomancer,,1
-Bend Time,6,(F),-,"Self,Ally","Play up to 3 (S) cards during (F) by paying the cost +1 (E).<br>If you target an ally, you may pay the extra (E) for them.","Turn End: Pay 3 (E)<br>Regain Phase: Pay 1 (E)",Chronomancer,,1
-Repeat,2+X,(S),3 (X),Enemy + (LS),"Repeat the last instance of damage the target took.<br>X = last damage instance.",Never (Consider card cost as 6(E) for <b>From the Future</b>),Chronomancer,,1
-Trade Time,3,(M),-,Ally,<b>Exhaust</b> a card with a base cost 4 (E) or more from your hand.<br>The target ally may immediately regain one of their cards.,Turn End,Chronomancer,,1
-Lifetimes Flow Past,8,(S),1 (X),Enemy,Deal damage equal to the next two health thresholds of the enemy.,Never,Chronomancer,,1
-Convert Time,2,(M),-,Upgrade,"Remains active until regained.<br>Gain 2 (E) whenever (F) or (S) begins.<br>Lose 1 (H) whenever (F) or (S) begins.",When only 1 (H) remains.,Chronomancer,,1
-Chronomancer Upgrade,15,(M),-,Upgrade,"+2 (H) Maximum<br>+2 (E) at Turn Start<br><b>On play, choose 1 upgrade:</b><br> - <b>From the Future</b> changes to 'half card (E) cost (round down) -1 (E)' (Never below 0)<br> - Regain cards with regain condition 'Never' during <b>Regain Phase</b>.","Pay 7 (E) (cannot be regained with <b>From the Future</b>)",Chronomancer,,1
+Title,Cost,Speed,Range,Target,Description,Regain,Type,Image,BackImage,Quantity
+Dash,0,(F),-,Self,Move up to 2 (X).,Phase End,Explorer,,explorer.png,1
+Stride,0,(M),-,Self,Move up to 2 (X).,Phase End,Explorer,,explorer.png,1
+Sneak,0,(S),-,Self,Move up to 1 (X).,Phase End,Explorer,,explorer.png,1
+Shortsword Strike,1,(M),1,(X) + Enemy,Deal 3 damage to an enemy in a neighboring space.,Phase End,Explorer,,explorer.png,1
+Longbow Shot,2,(S),4,(X) + Enemy,Deal 3 damage to an enemy within range 4.,Phase End,Explorer,,explorer.png,1
+Fan Shot,2,(F),3,(X) + (LS),Deal 1 damage to enemies in the target space and any 2 adjacent spaces.,Phase End,Explorer,,explorer.png,1
+Assist,1,(S),1,(X) + Ally,"Move 1 space in the direction of the target.<br>If an ally is adjacent, spend up to 3 (E) to heal them for the amount of (E) spent.",Regain Phase: Pay 1 (E),Explorer,,explorer.png,1
+Energy Surge,4,(F),-,Self,<b>Remains active until regained.</b><br>Gain +1 (E) at the start of each phase.<br> - Immediately set inactive if you take 3+ damage in a single turn.,Turn Start if inactive,Explorer,,explorer.png,1
+Explorer Upgrade,5,(M),-,Upgrade,"+2 (H) Maximum<br>+1 (E) at Turn Start<br><br><b>On play, choose 1 upgrade:</b><br> - Play movement cards in any phase<br><b>OR</b><br> - Play 1 (S) card in the (F) Phase each turn",Pay 3 (E),Explorer,,explorer.png,1
+Move,0,(F),1,Empty (X),Move to the target space.,Turn Start,Paladin,,paladin.png,2
+Regenerative Stride,1-3,(M),-,Self,Move by 1 (X) per (E) spent.<br>Regain 1 (H) per (X) moved.,Turn Start: Pay 1 (E),Paladin,,paladin.png,1
+Moving Wall,1,(M),1,Empty (X),"Move to the target position.<br>Until the next player phase begins, all damage you take is reduced by 1.",Turn Start,Paladin,,paladin.png,1
+Pray,2,(S),-,Self,Gain 2 (H).<br>Gain 1 (H) when the next Enemy Phase ends.,Turn Start,Paladin,,paladin.png,1
+Prayerful Strike,2,(S),1,(X) + Enemy,Deal 2 damage to the target.<br>Gain 1 (H) if the target dies.,Regain Phase: Pay 1 (E),Paladin,,paladin.png,1
+Flail Swipe,1,(S),1,(X),Deal 2 damage to enemies on the (X) and to enemies on (X) adjacent to the target area and your position.,Turn Start,Paladin,,paladin.png,1
+Protection of Faith,5,(M),-,Upgrade,After taking damage:<br> - Pay 1 (E) to deal 2 damage to the attacker.<br><b>OR</b><br> - Gain 1(H),-1 (E) in Regain Phase to not regain.,Paladin,,paladin.png,1
+Paladin Upgrade,7,(M),-,Upgrade,+4 (H) Maximum<br>+1 (E) at Turn Start<br><b>Steady Faith</b> now costs 1 (E) per 3 damage.<br><b>Bestow Blessings</b> can now target any willing ally.,Pay 2 (E),Paladin,,paladin.png,1
+Move,2,(F),-,Self,Move up to 1 (X).,Turn End,Chronomancer,,chronomancer.png,1
+Walk,2,(S),-,Self,Move up to 3 (X).,Turn End,Chronomancer,,chronomancer.png,1
+Time Stop,5,(S),2 (X),(X),Stop all Enemies on the target (X) and adjacent (X) from moving until the end of the turn.,Never,Chronomancer,,chronomancer.png,1
+Bend Time,6,(F),-,"Self,Ally","Play up to 3 (S) cards during (F) by paying the cost +1 (E).<br>If you target an ally, you may pay the extra (E) for them.",Turn End: Pay 3 (E)<br>Regain Phase: Pay 1 (E),Chronomancer,,chronomancer.png,1
+Repeat,2+X,(S),3 (X),Enemy + (LS),Repeat the last instance of damage the target took.<br>X = last damage instance.,Never (Consider card cost as 6(E) for <b>From the Future</b>),Chronomancer,,chronomancer.png,1
+Trade Time,3,(M),-,Ally,<b>Exhaust</b> a card with a base cost 4 (E) or more from your hand.<br>The target ally may immediately regain one of their cards.,Turn End,Chronomancer,,chronomancer.png,1
+Lifetimes Flow Past,8,(S),1 (X),Enemy,Deal damage equal to the next two health thresholds of the enemy.,Never,Chronomancer,,chronomancer.png,1
+Convert Time,2,(M),-,Upgrade,Remains active until regained.<br>Gain 2 (E) whenever (F) or (S) begins.<br>Lose 1 (H) whenever (F) or (S) begins.,When only 1 (H) remains.,Chronomancer,,chronomancer.png,1
+Chronomancer Upgrade,15,(M),-,Upgrade,"+2 (H) Maximum<br>+2 (E) at Turn Start<br><b>On play, choose 1 upgrade:</b><br> - <b>From the Future</b> changes to 'half card (E) cost (round down) -1 (E)' (Never below 0)<br> - Regain cards with regain condition 'Never' during <b>Regain Phase</b>.",Pay 7 (E) (cannot be regained with <b>From the Future</b>),Chronomancer,,chronomancer.png,1
